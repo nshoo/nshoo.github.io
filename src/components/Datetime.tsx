@@ -71,7 +71,7 @@ const FormattedDatetime = ({ pubDatetime, modDatetime }: DatetimesProps) => {
     minute: "2-digit",
   });
 
-  if (myDatetime.getHours() == 20) {
+  if (true) {
     return (
       <>
         <time dateTime={myDatetime.toISOString()}>{date}</time>
