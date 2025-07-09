@@ -18,7 +18,7 @@ The basic idea for this one was to make some kind of setup to measure the positi
 
 ## The Visualization
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gyzpOHsnOBQ?si=zfM8vDe9DNUs4041" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe class="youtube" src="https://www.youtube.com/embed/gyzpOHsnOBQ?si=zfM8vDe9DNUs4041" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 I’ll start here, because it’s pretty fun to look at. In terms of the technologies involved, it’s not very complicated. The ESP32 creates a WiFi hotspot, and serves the visualization webpage. The cool part about this setup is that the visualization acts as a captive portal, so as soon as you connect to the ESP it just pops up, like login pages often do (a little note, unfortunately the performance of the JS canvas seems appreciably worse in the captive popup). The sensor data is transferred to the webpage using a websocket server, where it’s visualized. The pond simulation is written in pure JS, and uses the HTML5 canvas. 
 

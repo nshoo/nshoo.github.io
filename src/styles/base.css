@@ -125,3 +125,8 @@
     @apply outline-2 outline-offset-1 outline-skin-fill focus-visible:no-underline focus-visible:outline-dashed;
   }
 }
+
+iframe.youtube {
+  width: 100%;
+  aspect-ratio: 16/9;
+}

@@ -48,4 +48,4 @@ The full idea, as it was conceived in the beginning, is to turn this into a poet
 
 ## Video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IXIQxSdZEW8?si=HxnQsnyuppESK_Oz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe class="youtube" src="https://www.youtube.com/embed/IXIQxSdZEW8?si=HxnQsnyuppESK_Oz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -35,7 +35,7 @@ The object I created ended up being a smallish box that I’ve labeled *TunePlay
 
 ![The left side of the device](@assets/images/pages/tune_player/left.webp)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OQqQ0uwu-_4?si=4_-9BZi9_I3knfiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe class="youtube" src="https://www.youtube.com/embed/OQqQ0uwu-_4?si=4_-9BZi9_I3knfiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## General plan
 
