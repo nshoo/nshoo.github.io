@@ -33,7 +33,8 @@ const images = import.meta.glob<{ default: ImageMetadata }>("/public/assets/show
       
       {frontmatter.github && <p class="w-full text-center"><a href={frontmatter.github}>source</a></p>}
       
-      <div class="w-[calc(round(down,40%/1lh)*1lh)] min-w-[6lh] float-left pt-4 pr-3 h-fit aspect-square">
+      <!-- Some fiddling with the padding necessary to get word wrapping lined up nice with the image -->
+      <div class={`w-[calc(round(down,40%/1lh)*1lh)] min-w-[6lh] float-left pr-3 h-fit aspect-square ${frontmatter.github ? "pt-2" : "pt-4"}`}>
         <Image src={images[frontmatter.image]()} alt="" class="thumbnail w-full h-full !m-0 object-cover"/>
       </div>
       <slot />
